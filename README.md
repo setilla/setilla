@@ -54,11 +54,13 @@ Hi! I'm Setayesh, a Senior React Developer passionate about creating high-qualit
   <img src="https://skillicons.dev/icons?i=git,github,figma,npm" />
 </p>
 
+<!--
 ### Artificial Intelligence
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,pytorch" />
 </p>
+-->
 
 ---
 
