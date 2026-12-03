@@ -45,13 +45,13 @@ Hi! I'm Setayesh, a Senior React Developer passionate about creating high-qualit
 ### Styling & UI
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tailwind,sass,materialui" />
+  <img src="https://skillicons.dev/icons?i=tailwind,materialui,sass" />
 </p>
 
 ### Tools & Workflow
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,npm" />
 </p>
 
 ### Artificial Intelligence
