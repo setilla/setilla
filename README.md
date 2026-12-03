@@ -11,9 +11,9 @@
   Building modern, scalable and beautiful web experiences.
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=setilla&label=Profile%20Views&color=9b59b6&style=flat" alt="Profile views" />
-</p>
+</p> -->
 
 ---
 
