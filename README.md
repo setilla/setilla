@@ -109,5 +109,5 @@ Hi! I'm Setayesh, a Senior React Developer passionate about creating high-qualit
 </p>
 
 <p align="center">
-  <i>Code with passion. Build with purpose. 💜</i>
+  <i>Code with passion. Build with purpose. </i>💜
 </p>
